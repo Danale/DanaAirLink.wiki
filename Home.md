@@ -37,7 +37,7 @@ Welcome to the DanaAirLink wiki!
 3.  Dana利用组播地址传输信息的方法
     *   前置知识
          *   IPv4组播地址和组播Mac地址的映射关系
-         *   ![IPv4McasttoMac](./IPv4McasttoMac.png)
+         *   ![IPv4McasttoMac](https://github.com/Danale/DanaAirLink/wiki/IPv4McasttoMac.png)
          *   WiFi网卡的工作方式
             *   Station
             *   Ap
